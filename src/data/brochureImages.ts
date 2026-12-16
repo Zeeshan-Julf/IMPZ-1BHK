@@ -44,8 +44,8 @@ export const BROCHURE_IMAGES: readonly BrochureImage[] = [
   {
     id: 'brochure-05',
     index: 5,
-    src: '/assets/aistudio/05_Living_Room_Maintenance_Updated_22ba97c7.webp',
-    alt: 'Living Room leading to Balcony — Maintenance issues found during viewing will be fixed before move-in',
+    src: '/assets/aistudio/05_Living_Room_Maintenance_Updated_6028bccb.webp',
+    alt: 'Living Room leading to Balcony',
     width: 1536,
     height: 1024,
   },
