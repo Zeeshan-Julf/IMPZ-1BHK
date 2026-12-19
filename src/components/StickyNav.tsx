@@ -3,7 +3,7 @@ import { trackIMPZEvent, triggerProgrammaticScrollToCharges } from '../lib/metaP
 
 const WHATSAPP_NUMBER = '971556401662';
 const WHATSAPP_MESSAGE =
-  "Hi, I'm interested in renting the 1-bedroom apartment at Centrium Tower 3, IMPZ. I'd like to discuss this further.";
+  'Hi, is the 1BHK in Centrium Tower 3, IMPZ still available?';
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 interface StickyNavProps {
